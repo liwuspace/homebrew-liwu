@@ -1,6 +1,6 @@
 cask "liwu" do
-  version "2.16.1"
-  sha256 "d380c0683818fe8d530097781b1eb5ba2ea227e4e05bd85fed35923f932fcff0"
+  version "2.16.2"
+  sha256 "f87dc6b91856b31275f5e1647d5210119a10eb8fe99666653f39df393e430333"
 
   url "https://github.com/liwuspace/liwu-releases/releases/download/v#{version}/Liwu-#{version}.dmg"
   name "Liwu"
